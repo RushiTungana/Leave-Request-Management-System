@@ -802,3 +802,25 @@ It provides a foundation for developing more advanced Human Resource Management 
 
 **Project:** Leave Request Management System
 
+
+---
+
+## 24. Application Screenshots
+
+The following screenshots are taken from the project report and show the actual application interface.
+
+| Employee Login | Employee Registration |
+|---|---|
+| ![Employee Login](docs/screenshots/01-employee-login.png) | ![Employee Registration](docs/screenshots/02-employee-registration.png) |
+
+### Employee Dashboard
+![Employee Dashboard](docs/screenshots/03-employee-dashboard.png)
+
+### Apply for Leave
+![Apply for Leave](docs/screenshots/04-apply-for-leave.png)
+
+### Admin Dashboard
+![Admin Dashboard](docs/screenshots/05-admin-dashboard.png)
+
+### Admin – All Leave Requests
+![Admin Leave Requests](docs/screenshots/06-admin-leave-requests.png)
